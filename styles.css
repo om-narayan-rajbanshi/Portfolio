@@ -446,12 +446,9 @@ textarea:focus {
   }
 
   .hero img,
-  .hero-image {
-    width: 140px;
-    height: 140px;
-    max-width: 45vw;
-    max-height: 28vh;
-    object-fit: cover;
-    margin: 0 auto;
-  }
+.hero-banner {
+  width: 100%;
+  max-height: 35vh;
+  object-fit: cover;
+}
 }
