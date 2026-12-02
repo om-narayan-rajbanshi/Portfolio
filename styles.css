@@ -434,3 +434,24 @@ textarea:focus {
     padding-top: 3.5rem;
   }
 }
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 100dvh;
+    padding: 1.5rem 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-sizing: border-box;
+  }
+
+  .hero img,
+  .hero-image {
+    width: 140px;
+    height: 140px;
+    max-width: 45vw;
+    max-height: 28vh;
+    object-fit: cover;
+    margin: 0 auto;
+  }
+}
