@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Om Narayan Rajbanshi — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#top" class="brand">Om Narayan Rajbanshi</span></a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="resume.pdf" class="resume-box" target="_blank" rel="noopener noreferrer">My Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-photo-wrap">
+      <img
+        src="profile.jpg"
+        alt="Portrait of Om Narayan"
+        class="hero-photo"
+      />
+    </div>
+
+    <div class="hero-content">
+      <p class="eyebrow">Java Backend Developer</p>
+      <h1>Building scalable, efficient backend solutions and reliable systems.</h1>
+      <p class="lead">
+        I design and implement robust Java applications, focusing on performance,
+        maintainability, and best practices.
+      </p>
+      <div class="cta-row">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section id="contact" class="section">
+      <div class="container contact-box">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s build something useful.</h2>
+          <p class="lead">
+            Open to backend, full-stack, and product engineering opportunities.
+          </p>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+        <span class="footer-status">
+        <span class="status-dot"></span> Hosur, India · Open to Software Engineering Roles </span>
+      <div class="footer-links">
+        <a href="https://github.com/om-narayan-rajbanshi" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/om-narayan-rajbanshi" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://instagram.com/omrajbanshi.in" target="_blank" rel="noreferrer">Instagram</a>
+    </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
